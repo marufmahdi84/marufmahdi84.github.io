@@ -25,11 +25,12 @@
     .timeline{display:grid;gap:14px}.job{display:grid;grid-template-columns:190px 1fr;gap:25px;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:18px}.job time{font-size:12px;color:var(--accent);font-weight:700}.job h3{font:700 18px Manrope,sans-serif;margin:0}.job .company{font-size:13px;color:#d0d5df;margin:3px 0 9px}.job p{font-size:13px;color:var(--muted);margin:0}.job ul{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--muted)}
     .videos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.vcard{background:var(--panel);border:1px solid var(--line);border-radius:19px;overflow:hidden}.vcard video{width:100%;aspect-ratio:16/9;background:#000;object-fit:cover}.vbody{padding:20px}.vbody small,.cbody small{color:var(--accent);font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.vbody h3,.cbody h3{font:700 19px Manrope,sans-serif;margin:7px 0}.vbody p,.cbody p{font-size:13px;color:var(--muted);margin:0}
     .channels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.channel{background:var(--panel);border:1px solid var(--line);border-radius:19px;overflow:hidden;transition:.2s;display:flex;flex-direction:column}.channel:hover{transform:translateY(-3px);border-color:#4a5a72}.cvisual{height:150px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.cvisual:before,.cvisual:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.22);border-radius:50%;width:220px;height:220px}.cvisual:after{width:150px;height:150px}.cvisual span{font:800 24px Manrope,sans-serif;letter-spacing:-1px;z-index:1;color:#fff;text-align:center;padding:0 10px}.cbody{padding:20px;flex:1;display:flex;flex-direction:column}.cbody .go{margin-top:14px;font-size:12px;font-weight:700;color:var(--accent2)}
+    .yt{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000}.side{display:flex;flex-direction:column;transition:.2s}.side:hover{transform:translateY(-3px);border-color:#4a5a72}.side .go{margin-top:14px;display:block;font-size:12px;font-weight:700;color:var(--accent2)}.cvisual.tall{height:auto;aspect-ratio:16/9}.channels.two{grid-template-columns:repeat(2,1fr)}
     .v1{background:linear-gradient(135deg,#3b2a6b,#1b2028)}.v2{background:linear-gradient(135deg,#6b2a3a,#1b2028)}.v3{background:linear-gradient(135deg,#2a5a6b,#1b2028)}
     .contactbox{background:linear-gradient(135deg,#202a38,#17191e 70%);border:1px solid #364354;border-radius:24px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contactbox h2{font:750 clamp(28px,4vw,42px)/1.15 Manrope,sans-serif;letter-spacing:-1.5px;margin:8px 0}.contactbox p{color:var(--muted);font-size:14px;margin:0}.contactlinks{display:flex;gap:10px;flex-wrap:wrap}.contactlinks a{border:1px solid #475365;padding:11px 15px;border-radius:99px;font-size:12px;font-weight:700}.contactlinks a:hover{background:#e8f1ff;color:#10151d}
     footer{padding:27px 0;color:#777f8c;font-size:12px}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:860px){.links{display:none}.hero{grid-template-columns:1fr;padding:60px 0;gap:34px}.photo-card{max-width:420px}.aboutgrid{grid-template-columns:1fr;gap:25px}.skills,.channels{grid-template-columns:repeat(2,1fr)}.sectionhead{display:block}.sectionhead p{margin-top:12px}.contactbox{display:block;padding:30px}.contactlinks{margin-top:22px}}
-    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 30px))}.hero h1{letter-spacing:-2.5px}.skills,.videos,.channels{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:8px}.facts{gap:9px}.fact{padding:15px}section{padding:60px 0}.navin{height:66px}.navbtn{padding:9px 14px}}
+    @media(max-width:560px){.channels.two{grid-template-columns:1fr}.wrap{width:min(var(--max),calc(100% - 30px))}.hero h1{letter-spacing:-2.5px}.skills,.videos,.channels{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:8px}.facts{gap:9px}.fact{padding:15px}section{padding:60px 0}.navin{height:66px}.navbtn{padding:9px 14px}}
   </style>
 </head>
 <body>
@@ -37,7 +38,7 @@
     <div class="wrap navin">
       <a class="brand" href="#home">MAHDI<span>.</span></a>
       <nav class="links" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#channels">Channels</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#explainers">Explainers</a><a href="#work">Animation</a><a href="#channels">Channels</a><a href="#contact">Contact</a>
       </nav>
       <a class="navbtn" href="#contact">Let's connect ↗</a>
     </div>
@@ -48,7 +49,7 @@
       <div>
         <div class="eyebrow">Social Media · SEO · Video</div>
         <h1>Hi, I'm<br><span>Mahdi Maruf.</span></h1>
-        <p>Junior Social Media Executive &amp; SEO at Daily Sun. I also edit videos, create explainer content for YouTube and make animated story videos.</p>
+        <p>Junior Social Media Executive &amp; SEO at Daily Sun. I also edit videos, create explainer content for YouTube and make animated story videos in English and Bangla.</p>
         <div class="actions">
           <a class="btn primary" href="#work">Watch my work ↗</a>
           <a class="btn" href="#contact">Get in touch</a>
@@ -122,21 +123,35 @@
       </div>
     </section>
 
-    <section id="work">
+    <section id="explainers">
       <div class="wrap">
-        <div class="sectionhead"><div><div class="kicker">04 / Work samples</div><h2>Animation work.</h2></div><p>Two samples of animated videos I've made. Press play to watch.</p></div>
+        <div class="sectionhead"><div><div class="kicker">04 / Video editing</div><h2>Explainer videos.</h2></div><p>Research, script, voiceover and editing. A demo from my Explain Box channel.</p></div>
         <div class="videos">
           <article class="vcard">
-            <video controls preload="none" playsinline poster="ryan-poster.jpg">
-              <source src="ryan-sample.mp4" type="video/mp4">
-            </video>
-            <div class="vbody"><small>Animated story · 1:29</small><h3>Ryan: A Family Story</h3><p>A short family drama: a son, a struggling mother and a moment that goes too far. Cartoon animation synced to voice, with lip movement and expressions.</p></div>
+            <iframe class="yt" src="https://www.youtube-nocookie.com/embed/dC8cJQutN68?rel=0" title="Explain Box explainer video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="vbody"><small>Explain Box · Explainer</small><h3>Explainer video demo</h3><p>Scripted, voiced and edited by me: research-led storytelling with visuals, motion graphics and pacing built for YouTube.</p></div>
           </article>
+          <a class="vcard side" href="https://www.youtube.com/@ExplainBox2.0" target="_blank" rel="noreferrer">
+            <div class="cvisual v1 tall"><span>EXPLAIN BOX</span></div>
+            <div class="vbody"><small>YouTube channel</small><h3>More on Explain Box</h3><p>Mysterious places, history, strange laws and curious facts from around the world.</p><span class="go">Visit channel ↗</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="sectionhead"><div><div class="kicker">05 / Animation</div><h2>Animated stories.</h2></div><p>One English and one Bangla animated video. Press play to watch.</p></div>
+        <div class="videos">
           <article class="vcard">
             <video controls preload="none" playsinline poster="lastman-poster.jpg">
               <source src="lastman-sample.mp4" type="video/mp4">
             </video>
-            <div class="vbody"><small>Animated explainer · first minute</small><h3>The Last Man on Earth</h3><p>The opening minute of a 6-minute animated "what if" explainer, with original characters, data graphics and narration.</p></div>
+            <div class="vbody"><small>English · Animated explainer · first minute</small><h3>The Last Man on Earth</h3><p>The opening minute of a 6-minute animated "what if" video, with original characters, data graphics and narration.</p></div>
+          </article>
+          <article class="vcard">
+            <iframe class="yt" src="https://www.youtube-nocookie.com/embed/nt9hVBzvf-0?rel=0" title="Bangla animated story" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="vbody"><small>বাংলা · Animated story</small><h3>Bangla animated story</h3><p>A real-life style story from my Mahdi Maruf channel, animated with characters, voice sync and music.</p></div>
           </article>
         </div>
       </div>
@@ -144,19 +159,15 @@
 
     <section id="channels">
       <div class="wrap">
-        <div class="sectionhead"><div><div class="kicker">05 / Channels</div><h2>My YouTube channels.</h2></div><p>Explainers and story videos I script, edit and publish.</p></div>
-        <div class="channels">
+        <div class="sectionhead"><div><div class="kicker">06 / Channels</div><h2>My YouTube channels.</h2></div><p>Explainers and story videos I script, edit and publish.</p></div>
+        <div class="channels two">
+          <a class="channel" href="https://www.youtube.com/@MahdiMaruf-MM" target="_blank" rel="noreferrer">
+            <div class="cvisual v2"><span>MAHDI MARUF</span></div>
+            <div class="cbody"><small>YouTube · Stories</small><h3>Mahdi Maruf</h3><p>Bangla story videos based on real-life events, told with animation and voice.</p><span class="go">Visit channel ↗</span></div>
+          </a>
           <a class="channel" href="https://www.youtube.com/@ExplainBox2.0" target="_blank" rel="noreferrer">
             <div class="cvisual v1"><span>EXPLAIN BOX</span></div>
             <div class="cbody"><small>YouTube · Explainers</small><h3>Explain Box</h3><p>Explainer videos on mysterious places, history, strange laws and curious facts from around the world.</p><span class="go">Visit channel ↗</span></div>
-          </a>
-          <a class="channel" href="https://www.youtube.com/@MahdiMaruf-MM" target="_blank" rel="noreferrer">
-            <div class="cvisual v2"><span>MAHDI MARUF</span></div>
-            <div class="cbody"><small>YouTube · Stories</small><h3>Mahdi Maruf</h3><p>Story videos based on real-life events, told with animation and voice.</p><span class="go">Visit channel ↗</span></div>
-          </a>
-          <a class="channel" href="https://www.youtube.com/@TabassumDristi" target="_blank" rel="noreferrer">
-            <div class="cvisual v3"><span>TABASSUM DRISTI</span></div>
-            <div class="cbody"><small>YouTube · Animated stories</small><h3>Tabassum Dristi</h3><p>Animated Bangla story videos about family, village life and everyday struggles.</p><span class="go">Visit channel ↗</span></div>
           </a>
         </div>
       </div>
@@ -165,7 +176,7 @@
     <section id="contact">
       <div class="wrap">
         <div class="contactbox">
-          <div><div class="kicker">06 / Contact</div><h2>Let's create<br>something meaningful.</h2><p>Have a project, opportunity or collaboration in mind? Get in touch.</p></div>
+          <div><div class="kicker">07 / Contact</div><h2>Let's create<br>something meaningful.</h2><p>Have a project, opportunity or collaboration in mind? Get in touch.</p></div>
           <div class="contactlinks">
             <a href="https://www.youtube.com/@MahdiMaruf-MM" target="_blank" rel="noreferrer">YouTube ↗</a>
           </div>
